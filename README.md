@@ -9,6 +9,7 @@ Play GIFs and videos as color ASCII art in your terminal.
 - 24-bit color, with optional background
 - Adjustable width, loops, saturation and contrast
 - Video sound (needs FFmpeg)
+- MP4 export
 
 ## Requirements
 
@@ -40,6 +41,7 @@ python main.py video.mp4 --no-bg --loops 1
 | `--loops` | `0` | Times to play; `0` means forever |
 | `--saturation` | `1.2` | Color strength; `1.0` is unchanged |
 | `--contrast` | `1.1` | Contrast; `1.0` is unchanged |
+| `-o`, `--output` | off | Save as an MP4 instead of playing (160 wide unless `-w` is set) |
 
 Press `Ctrl+C` to stop.
 
@@ -56,8 +58,8 @@ Press `Ctrl+C` to stop.
 3. Commit your changes.
 4. Open a pull request describing what you changed and why.
 
-Ideas: save output to a file, webcam input, grayscale mode, tests.
+Ideas: webcam input, grayscale mode, tests.
 
 ## License
 
-MIT. See `LICENSE`
+MIT. See [LICENSE](LICENSE).
